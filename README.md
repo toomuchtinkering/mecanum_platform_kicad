@@ -8,6 +8,12 @@ This is revision 2.1, the board on the robot.
 
 ![The controller board, revision 2.1, in KiCad's 3D view](docs/board_rev2.1.png)
 
+[![One Board for Everything](https://img.youtube.com/vi/D8ALRND-1RY/maxresdefault.jpg)](https://youtu.be/D8ALRND-1RY)
+
+**Video:** [One Board for Everything](https://youtu.be/D8ALRND-1RY) on YouTube, the third video of a series on
+this robot: how the board is laid out, the power supply, the ESP32-C3, the motor drivers, soldering it,
+and what changed between the revisions.
+
 ## The board
 
 - 99 × 59 mm, four copper layers: a solid ground plane, a layer for the supply voltages, and signals
