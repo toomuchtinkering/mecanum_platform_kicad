@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TMC2209-LA")(type "KiCad")(uri "${KIPRJMOD}/Library/Symbols/TMC2209-LA.kicad_sym")(options "")(descr ""))
+  (lib (name "XT60PW-M")(type "KiCad")(uri "${KIPRJMOD}/Library/Symbols/XT60PW-M.kicad_sym")(options "")(descr ""))
+  (lib (name "TL3305AF260QG")(type "KiCad")(uri "${KIPRJMOD}/Library/Symbols/TL3305AF260QG.kicad_sym")(options "")(descr ""))
+  (lib (name "SMBJ5.0A-TR")(type "KiCad")(uri "${KIPRJMOD}/Library/Symbols/SMBJ5.0A-TR.kicad_sym")(options "")(descr ""))
+  (lib (name "USB4105-GF-A-120")(type "KiCad")(uri "${KIPRJMOD}/Library/Symbols/USB4105-GF-A-120.kicad_sym")(options "")(descr ""))
+)
